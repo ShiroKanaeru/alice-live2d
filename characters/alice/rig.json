@@ -395,10 +395,10 @@
       "meshRows": 4,
       "src": "parts/eye_R_lashes_upper.png",
       "bounds": {
-        "x": 402,
-        "y": 423,
-        "w": 147,
-        "h": 69
+        "x": 409,
+        "y": 439,
+        "w": 124,
+        "h": 53
       },
       "visible": true,
       "opacity": 1
@@ -416,10 +416,10 @@
       "meshRows": 4,
       "src": "parts/eye_L_lashes_upper.png",
       "bounds": {
-        "x": 599,
-        "y": 391,
-        "w": 143,
-        "h": 73
+        "x": 625,
+        "y": 410,
+        "w": 117,
+        "h": 54
       },
       "visible": true,
       "opacity": 1
