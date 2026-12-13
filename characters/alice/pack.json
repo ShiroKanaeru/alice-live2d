@@ -12,6 +12,12 @@
     ],
     "badgeStyle": "icon"
   },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0,
+      "offsetY": 0
+    }
+  },
   "license": "LicenseRef-Alice-Owner",
   "i18n": {
     "en": {
@@ -48,12 +54,6 @@
       "tagline": "은발 적안 작은 금관",
       "featureHint": "Alice 상반신 Live2D",
       "keywords": "alice"
-    }
-  },
-  "render": {
-    "bangsShadow": {
-      "alpha": 0,
-      "offsetY": 0
     }
   }
 }
