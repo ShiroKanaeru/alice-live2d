@@ -49,5 +49,11 @@
       "featureHint": "Alice 상반신 Live2D",
       "keywords": "alice"
     }
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0,
+      "offsetY": 0
+    }
   }
 }
