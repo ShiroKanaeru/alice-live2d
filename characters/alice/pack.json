@@ -12,12 +12,6 @@
     ],
     "badgeStyle": "icon"
   },
-  "render": {
-    "bangsShadow": {
-      "alpha": 0.18,
-      "offsetY": 10
-    }
-  },
   "license": "LicenseRef-Alice-Owner",
   "i18n": {
     "en": {
