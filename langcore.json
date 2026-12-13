@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "name": {
+    "en": "Alice Live2D",
+    "zh-CN": "Alice Live2D"
+  },
+  "description": "Alice (AliceHUB) bust Live2D character package for LangCore Live2D Studio.",
+  "author": "ShiroKanaeru / AliceHUB",
+  "license": "LicenseRef-Alice-Owner",
+  "characters": [
+    {
+      "id": "alice",
+      "pack": "characters/alice/pack.json"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "alice",
+  "order": 101,
+  "accent": "#C62828",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "parts/headdress_crown.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "icon"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.18,
+      "offsetY": 10
+    }
+  },
+  "license": "LicenseRef-Alice-Owner",
+  "i18n": {
+    "en": {
+      "name": "Alice",
+      "studioTitle": "Alice Live2D Studio",
+      "tagline": "Silver hair, red eyes, little gold crown",
+      "featureHint": "Alice bust rig: blink, gaze, lip-sync, hair physics",
+      "keywords": "alice vtuber gothic"
+    },
+    "zh-CN": {
+      "name": "Alice",
+      "studioTitle": "Alice Live2D Studio",
+      "tagline": "银发红瞳小金冠",
+      "featureHint": "Alice 半身 Live2D",
+      "keywords": "alice"
+    },
+    "zh-TW": {
+      "name": "Alice",
+      "studioTitle": "Alice Live2D Studio",
+      "tagline": "銀髮紅瞳小金冠",
+      "featureHint": "Alice 半身 Live2D",
+      "keywords": "alice"
+    },
+    "ja": {
+      "name": "Alice",
+      "studioTitle": "Alice Live2D Studio",
+      "tagline": "銀髪・赤目・小さな金冠",
+      "featureHint": "Alice バストアップ Live2D",
+      "keywords": "alice"
+    },
+    "ko": {
+      "name": "Alice",
+      "studioTitle": "Alice Live2D Studio",
+      "tagline": "은발 적안 작은 금관",
+      "featureHint": "Alice 상반신 Live2D",
+      "keywords": "alice"
+    }
+  }
+}
